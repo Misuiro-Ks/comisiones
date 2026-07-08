@@ -135,3 +135,13 @@ button:active {
         padding: 12px;
     }
 }
+
+.error {
+    display: block;
+    color: #ef4444;
+    font-style: italic;
+    font-size: 0.8rem;
+    margin-top: -12px;
+    margin-bottom: 12px;
+    min-height: 14px;
+}
